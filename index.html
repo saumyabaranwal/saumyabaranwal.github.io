@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111612">
+<title>Saumya Baranwal</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="nav-wrap">
+<a class="logo" href="#top" aria-label="Home">SB<span>.</span></a>
+<nav id="main-nav" aria-label="Main navigation">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#profiles">Profiles</a>
+<button id="mobile-console" class="mobile-console">Open console &gt;_</button></nav>
+<div class="actions"><button id="command-open" title="Open navigation console" aria-label="Open navigation console"><span>&gt;_</span><kbd>Ctrl Q</kbd></button><button id="theme" aria-label="Switch color theme" title="Switch color theme">☼</button><button id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav"><span class="menu-lines" aria-hidden="true"></span></button></div>
+</div></header>
+<main id="top" class="content">
+<section class="hero">
+<div><p class="hello">hey, this is</p><h1 id="name" data-text="Saumya Baranwal">Saumya Baranwal</h1><p class="lead" id="headline"></p>
+<div class="hero-actions">
+  <a href="#projects" class="primary">View projects ↗</a>
+
+  <a id="email" class="social-icon"
+     href="mailto:saumya.bar@gmail.com"
+     aria-label="Email" title="Email">
+    <svg viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2"/>
+      <path d="m3 7 9 6 9-6"/>
+    </svg>
+  </a>
+
+  <a id="linkedin" class="social-icon"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="LinkedIn" title="LinkedIn">
+    <svg viewBox="0 0 24 24">
+      <path d="M4 9v11h4V9z M12 20V9h4v2
+               c1-2 5-3 5 3v6h-4v-6
+               c0-2-2-2-2 0v6z"/>
+      <circle cx="6" cy="5" r="2"/>
+    </svg>
+  </a>
+
+  <a id="github" class="social-icon"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="GitHub" title="GitHub">
+    <svg viewBox="0 0 24 24">
+      <path d="M9 19c-4 1-4-2-6-3
+      m12 5v-4c0-1-.3-2-1-2.5
+      3-.3 6-1.5 6-6A5 5 0 0 0 19 5
+      c.3-1 .3-2 0-3-2 0-4 1-5 2
+      a14 14 0 0 0-4 0C9 3 7 2 5 2
+      c-.3 1-.3 2 0 3a5 5 0 0 0-1 4
+      c0 4.5 3 5.7 6 6-.7.5-1 1.5-1 2.5v4"/>
+    </svg>
+  </a>
+</div>
+</div>
+<div class="artwork" id="artwork"><img id="portrait" alt="Pixel illustration of a person at a computer"><canvas id="veil" aria-hidden="true"></canvas></div>
+</section>
+<div id="sections"></div>
+<footer><span id="copyright"></span><a href="#top">Back to top ↑</a></footer>
+</main>
+<dialog id="detail"><div id="detail-content"></div></dialog>
+<dialog id="terminal"><div class="term-header"><span>guest@portfolio — zsh</span><button id="term-close" aria-label="Close console">×</button></div><div class="term-body"><div id="term-output" aria-live="polite"></div><form id="term-form"><label for="command">➜</label><input id="command" placeholder="Type help" autocomplete="off" spellcheck="false"></form></div></dialog>
+<canvas id="splash" aria-hidden="true"></canvas>
+<div id="error" role="alert" hidden></div>
+</body>
+</html>

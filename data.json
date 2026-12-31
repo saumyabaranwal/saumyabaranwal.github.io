@@ -1,0 +1,422 @@
+{
+  "profile": {
+    "name": "Saumya Baranwal",
+    "headline": "Computer Science student building thoughtful software and AI-powered applications.",
+    "intro": "I'm a Computer Science Engineering student at Jaypee Institute of Information Technology, interested in software engineering, full-stack development and AI. I enjoy building practical products, exploring new technologies and working with collaborative teams.",
+    "location": "Noida, Uttar Pradesh, India",
+    "email": "saumya.bar@gmail.com",
+    "links": {
+      "linkedin": "https://linkedin.com/in/saumya-baranwal",
+      "github":"https://github.com/saumyabaranwal"
+    },
+    "availability": null,
+    "resume": null,
+    "portrait": "assets/pixel-portrait-light.png",
+    "portraitDark": "assets/pixel-portrait-light.png"
+  },
+  "technicalSkills": [
+    {
+      "id": "programming-languages",
+      "category": "Programming Languages",
+      "items": [
+        {
+          "name": "C++",
+          "level": null
+        },
+        {
+          "name": "Python",
+          "level": null
+        },
+        {
+          "name": "JavaScript",
+          "level": null
+        },
+        {
+          "name": "SQL",
+          "level": null
+        },
+        {
+          "name": "Go",
+          "level": "Learning"
+        },
+        {
+          "name": "Java",
+          "level": "Familiar"
+        }
+      ]
+    },
+    {
+      "id": "core-cs",
+      "category": "Core CS Concepts",
+      "items": [
+        {
+          "name": "Data Structures & Algorithms"
+        },
+        {
+          "name": "Object-Oriented Programming"
+        },
+        {
+          "name": "DBMS"
+        },
+        {
+          "name": "Software Development Principles"
+        }
+      ]
+    },
+    {
+      "id": "web-development",
+      "category": "Web Development",
+      "items": [
+        {
+          "name": "React.js"
+        },
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "Express.js"
+        },
+        {
+          "name": "FastAPI"
+        },
+        {
+          "name": "REST APIs"
+        },
+        {
+          "name": "HTML"
+        },
+        {
+          "name": "CSS"
+        }
+      ]
+    },
+    {
+      "id": "ai-ml-llms",
+      "category": "AI, ML & LLMs",
+      "items": [
+        {
+          "name": "LLM Integration (Gemini API)"
+        },
+        {
+          "name": "AI Agent Design"
+        },
+        {
+          "name": "Prompt Engineering"
+        },
+        {
+          "name": "Claude AI"
+        },
+        {
+          "name": "GenAI Coding"
+        },
+        {
+          "name": "OCR (RapidOCR)"
+        },
+        {
+          "name": "pypdf"
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "category": "Databases",
+      "items": [
+        {
+          "name": "MongoDB"
+        },
+        {
+          "name": "MySQL"
+        },
+        {
+          "name": "Schema Design"
+        }
+      ]
+    },
+    {
+      "id": "tools-practices",
+      "category": "Tools & Practices",
+      "items": [
+        {
+          "name": "Git"
+        },
+        {
+          "name": "GitHub"
+        },
+        {
+          "name": "VS Code Extension API"
+        },
+        {
+          "name": "Figma"
+        },
+        {
+          "name": "Canva"
+        },
+        {
+          "name": "Agile / Collaborative Workflows"
+        },
+        {
+          "name": "UI/UX Design"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "ghost-data-audit-agent",
+      "title": "Ghost Data Audit Agent",
+      "subtitle": "HackerRank Orchestrate",
+      "genre": "Agentic AI",
+      "description": "An AI agent that audits whether a user's data was truly deleted across JSON files, logs, PDFs and screenshots.",
+      "details": [
+        "Built a five-stage pipeline covering classification, identity, evidence, policy and planning.",
+        "Processed all 518 requests.",
+        "Achieved correct status on 32/32 sample cases and 174/193 expected steps with zero extra steps.",
+        "Used Gemini for cached classification and a deterministic planner to prevent the LLM from inventing steps."
+      ],
+      "techStack": [
+        "Python",
+        "Gemini API",
+        "RapidOCR",
+        "pypdf"
+      ],
+      "github": "https://github.com/saumyabaranwal/hackerrank-orchestrate-october26",
+      "demo": null,
+      "status": "Completed",
+      "cover": {
+        "style": "typographic",
+        "accent": "maroon",
+        "image": null
+      }
+    },
+    {
+      "id": "flagpilot",
+      "title": "FlagPilot",
+      "genre": "Developer Tools",
+      "description": "A feature-flag management tool with a VS Code extension and a Node.js/Express REST API, allowing flags to be created, toggled and targeted without redeployment.",
+      "details": [
+        "Built a VS Code extension and Node.js/Express REST API.",
+        "Designed a seven-table MySQL schema with foreign keys, unique constraints, a view, an index and an audit trigger.",
+        "Wrote shell tests covering all 10 flag-evaluation cases."
+      ],
+      "techStack": [
+        "Node.js",
+        "Express",
+        "MySQL",
+        "VS Code Extension API"
+      ],
+      "github": "https://github.com/saumyabaranwal/flagpilot",
+      "demo": null,
+      "status": "Completed",
+      "cover": {
+        "style": "typographic",
+        "accent": "lavender",
+        "image": null
+      }
+    },
+    {
+      "id": "pocketcart",
+      "title": "PocketCart",
+      "genre": "Full Stack",
+      "description": "A full-stack MERN application integrated with a Chrome Extension for saving product URLs into collections.",
+      "details": [
+        "Designed and tested REST APIs for reliability.",
+        "Implemented MongoDB-backed persistent storage.",
+        "Built a dashboard to organise and access saved product links."
+      ],
+      "techStack": [
+        "MongoDB",
+        "Express.js",
+        "React",
+        "Node.js",
+        "Chrome Extension"
+      ],
+      "github": "https://github.com/saumyabaranwal/pocketcart",
+      "demo": null,
+      "status": "Completed",
+      "cover": {
+        "style": "typographic",
+        "accent": "beige",
+        "image": null
+      }
+    },
+    {
+      "id": "drop",
+      "title": "Drop",
+      "subtitle": "Temporary Content Sharing",
+      "genre": "Backend Engineering",
+      "description": "A text-sharing service where unique links expire after a set time, a view limit or manual deletion, with optional password protection.",
+      "details": [
+        "Set up the project structure.",
+        "Building the backend in milestones with Go, the chi router and PostgreSQL using pgx and raw SQL.",
+        "A React frontend is planned."
+      ],
+      "techStack": [
+        "Go",
+        "PostgreSQL",
+        "chi",
+        "pgx",
+        "React (planned)"
+      ],
+      "github": "https://github.com/saumyabaranwal/drop",
+      "demo": null,
+      "status": "In Progress",
+      "cover": {
+        "style": "typographic",
+        "accent": "maroon",
+        "image": null
+      }
+    }
+  ],
+  "education": [
+    {
+      "id": "jiit-btech",
+      "institution": "Jaypee Institute of Information Technology",
+      "location": "Noida, Uttar Pradesh",
+      "degree": "B.Tech",
+      "field": "Computer Science Engineering",
+      "startYear": 2025,
+      "endYear": 2029,
+      "cgpa": "8.95/10",
+      "notes": []
+    },
+    {
+      "id": "cambridge-school",
+      "institution": "Cambridge School, Indirapuram",
+      "location": "Ghaziabad, Uttar Pradesh",
+      "degree": "CBSE School Education",
+      "field": "Science Stream",
+      "startYear": null,
+      "endYear": null,
+      "scores": [
+        {
+          "label": "Class XII",
+          "value": "96.6%",
+          "note": "Stream Topper"
+        }
+      ]
+    }
+  ],
+  "codingProfiles": [
+    {
+      "id": "leetcode",
+      "platform": "LeetCode",
+      "username": "saumyabaranwal",
+      "url": "https://leetcode.com/u/saumyabaranwal",
+      "stats": [
+        {
+          "label": "Problems solved",
+          "value": "180+"
+        },
+        {
+          "label": "Contest Rating",
+          "value": "1623"
+        }
+      ],
+      "badges": [],
+      "notes": []
+    },
+    {
+      "id": "codechef",
+      "platform": "CodeChef",
+      "username": "saumyabar",
+      "url": "https://www.codechef.com/users/saumyabar",
+      "stats": [
+        {
+          "label": "Rating",
+          "value": "2-Star (max 1421)"
+        }
+      ],
+      "badges": [],
+      "notes": []
+    },
+    {
+      "id": "hackerrank",
+      "platform": "HackerRank",
+      "username": "saumyabaranwal",
+      "url": "https://www.hackerrank.com/profile/saumyabaranwal",
+      "stats": [],
+      "badges": [],
+      "notes": []
+    },
+    {
+      "id": "codeforces",
+      "platform": "Codeforces",
+      "username": "saumyabaranwal",
+      "url": "https://codeforces.com/profile/saumyabaranwal",
+      "stats": [],
+      "badges": [],
+      "notes": []
+    }
+  ],
+  "experience": [
+    {
+      "id": "kode-with-klossy",
+      "organisation": "Kode With Klossy",
+      "role": "Scholar",
+      "location": "Remote",
+      "startDate": "June 2024",
+      "endDate": "August 2025",
+      "description": [
+        "Designed, developed and debugged responsive web applications with HTML, CSS and JavaScript, building interactive features in the Web Development track.",
+        "Used SQL and Tableau to analyse datasets, test hypotheses and build dashboards through exploratory data analysis in the Data Science track."
+      ]
+    }
+  ],
+  "extracurriculars": [
+    {
+      "id": "dsc-jiit",
+      "organisation": "Developer Students Club",
+      "role": "Core Team Member",
+      "duration": null,
+      "description": null
+    },
+    {
+      "id": "parola",
+      "organisation": "Parola: the Literary Society",
+      "role": "Core Team Member",
+      "duration": null,
+      "description": null
+    },
+    {
+      "id": "mun-secretary-general",
+      "organisation": "CAMUN: MUN Society of CSI",
+      "role": "Secretary General",
+      "duration": null,
+      "description": "Led planning and execution of events while coordinating multiple teams."
+    }
+  ],
+  "certifications": [
+    {
+      "id": "aws-cloud-101",
+      "name": "Introduction to Cloud 101",
+      "issuer": "AWS Educate",
+      "date": null,
+      "credentialUrl": null,
+      "type": "Training Badge"
+    },
+    {
+      "id": "aws-ml-foundations",
+      "name": "Machine Learning Foundations",
+      "issuer": "AWS Educate",
+      "date": null,
+      "credentialUrl": null,
+      "type": "Training Badge"
+    },
+    {
+      "id": "aws-genai",
+      "name": "Introduction to Generative AI",
+      "issuer": "AWS Educate",
+      "date": null,
+      "credentialUrl": null,
+      "type": "Training Badge"
+    },
+    {
+      "id": "hackerrank-problem-solving-basic",
+      "name": "Problem Solving (Basic)",
+      "issuer": "HackerRank",
+      "date": null,
+      "credentialUrl": null,
+      "type": "Certificate"
+    }
+  ]
+}
