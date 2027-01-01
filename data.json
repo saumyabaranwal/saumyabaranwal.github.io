@@ -391,7 +391,7 @@
       "name": "Introduction to Cloud 101",
       "issuer": "AWS Educate",
       "date": null,
-      "credentialUrl": null,
+      "credentialUrl": "https://www.credly.com/earner/earned/badge/15fb6963-2b67-45c4-99a6-3af269be9050",
       "type": "Training Badge"
     },
     {
@@ -399,7 +399,7 @@
       "name": "Machine Learning Foundations",
       "issuer": "AWS Educate",
       "date": null,
-      "credentialUrl": null,
+      "credentialUrl": "https://www.credly.com/badges/e883b206-5240-49b8-b54e-c12aa2cadd70/public_url",
       "type": "Training Badge"
     },
     {
@@ -407,7 +407,7 @@
       "name": "Introduction to Generative AI",
       "issuer": "AWS Educate",
       "date": null,
-      "credentialUrl": null,
+      "credentialUrl": "https://www.credly.com/earner/earned/badge/54da5cce-807e-402f-8163-b7d1b6b333f7",
       "type": "Training Badge"
     },
     {
@@ -415,7 +415,7 @@
       "name": "Problem Solving (Basic)",
       "issuer": "HackerRank",
       "date": null,
-      "credentialUrl": null,
+      "credentialUrl": "https://www.hackerrank.com/certificates/acfb944a07b6",
       "type": "Certificate"
     }
   ]
